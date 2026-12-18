@@ -10,6 +10,13 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: 'Budget-Meal Planner',
+    description:
+      'A grocery-budget meal planner that pulls live Kroger prices to build weekly meal plans that fit both your budget and your calorie goals.',
+    technologies: ['TypeScript', 'Node.js', 'PostgreSQL', 'Expo'],
+    sourceUrl: 'https://github.com/barjr/meal-planner',
+  },
+  {
     title: 'ResQ',
     description:
       'A smart alert system that lets event attendees request emergency help with one tap. Responders and bystanders receive real-time alerts with geolocation, descriptions, and severity guidance, improving coordination and response times.',
