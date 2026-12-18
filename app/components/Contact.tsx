@@ -1,18 +1,10 @@
+import SectionHeading from './SectionHeading';
+
 const Contact = () => {
   return (
-    <section
-      id='contact'
-      className='relative min-h-[75vh] bg-black px-6 py-24 text-white lg:px-16 pt-20'
-    >
-      <div className='mx-auto grid w-full max-w-6xl gap-16 border-t border-zinc-800 pt-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24'>
-        <div>
-          <p className='mb-5 text-sm uppercase tracking-[0.3em] text-zinc-500'>
-            Get in touch
-          </p>
-          <h2 className='max-w-md text-5xl font-light tracking-tight sm:text-6xl'>
-            Let&apos;s build something useful.
-          </h2>
-        </div>
+    <section id='contact' className='scroll-mt-16 border-t border-zinc-900'>
+      <div className='mx-auto grid max-w-6xl gap-12 px-6 py-24 sm:py-32 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16'>
+        <SectionHeading eyebrow='Contact' title="Let's build something useful." />
 
         <div className='flex flex-col justify-between gap-12'>
           <div>
@@ -22,7 +14,7 @@ const Contact = () => {
             </p>
             <a
               href='mailto:barjrwork@gmail.com'
-              className='mt-8 inline-block border-b border-zinc-500 pb-2 text-2xl text-white transition-colors hover:border-white hover:text-zinc-300 sm:text-3xl'
+              className='mt-8 inline-block break-all border-b border-zinc-600 pb-2 text-2xl text-white transition-colors hover:border-white sm:text-3xl'
             >
               barjrwork@gmail.com <span aria-hidden='true'>↗</span>
             </a>
@@ -44,6 +36,9 @@ const Contact = () => {
           </div>
         </div>
       </div>
+      <footer className='mx-auto max-w-6xl border-t border-zinc-900 px-6 py-8 text-sm text-zinc-600'>
+        © {new Date().getFullYear()} Brian. Built with Next.js.
+      </footer>
     </section>
   );
 };
