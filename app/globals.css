@@ -13,12 +13,6 @@ html::-webkit-scrollbar {
   display: none;
 }
 
-body {
-  font-family: var(--font-Roboto), sans-serif;
-  color: white;
-  background-color: black;
-}
-
 @theme inline {
   --font-heading: var(--font-sans);
   --font-sans: var(--font-sans);
@@ -197,11 +191,5 @@ body {
 
   html {
     @apply font-sans;
-  }
-}
-
-@media (max-width: 600px) {
-  .flex-container {
-    flex-direction: column;
   }
 }
