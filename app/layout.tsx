@@ -5,9 +5,9 @@ import { cn } from '@/lib/utils';
 
 const geist = Geist({ subsets: ['latin'], variable: '--font-sans' });
 
-const title = 'Brian | Full-stack Software Engineer';
+const title = 'Brian Rolbiecki | Full-stack Software Engineer';
 const description =
-  'Portfolio of Brian, a full-stack software engineer working with React, TypeScript and Python.';
+  'Portfolio of Brian Rolbiecki, a full-stack software engineer working with React, TypeScript and Python.';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://portfolio-pi-pied-38.vercel.app'),

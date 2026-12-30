@@ -136,7 +136,7 @@ portfolio/
 
 Most content is stored as plain data at the top of each section component.
 
-**Add a project.** Add an entry to the `projects` array in [`app/components/Projects.tsx`](app/components/Projects.tsx). `liveUrl` and `screenshots` are optional. The "Live site" link only appears when `liveUrl` is set, and a project with `screenshots` gets a full-width card.
+**Add a project.** Add an entry to the `projects` array in [`app/components/Projects.tsx`](app/components/Projects.tsx). `sourceUrl`, `liveUrl` and `screenshots` are optional. The "Source code" and "Live site" links only appear when their URLs are set, and a project with `screenshots` gets a full-width card.
 
 ```ts
 {

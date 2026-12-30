@@ -8,7 +8,7 @@ type Project = {
   title: string;
   description: string;
   technologies: string[];
-  sourceUrl: string;
+  sourceUrl?: string;
   liveUrl?: string;
   screenshots?: { src: StaticImageData; alt: string }[];
 };
@@ -32,10 +32,16 @@ const projects: Project[] = [
     ],
   },
   {
+    title: 'Satellite Telemetry Ground System',
+    description:
+      'A ground system for simulated spacecraft. It decodes CCSDS telemetry packets, stores the readings in PostgreSQL, and serves the data and out-of-limit alarms through an API.',
+    technologies: ['Python', 'FastAPI', 'PostgreSQL', 'Docker'],
+  },
+  {
     title: 'ResQ',
     description:
-      'A smart alert system that lets event attendees request emergency help with one tap. Responders and bystanders receive real-time alerts with geolocation, descriptions, and severity guidance, designed to improve coordination and response times.',
-    technologies: ['Flutter', 'Dart', 'C++', 'JavaScript'],
+      'Senior capstone, where I led a team of five. A smart alert system that lets event attendees request emergency help with one tap. Responders and bystanders receive real-time alerts with geolocation, descriptions, and severity guidance, designed to improve coordination and response times.',
+    technologies: ['Flutter', 'Dart', 'Firebase'],
     sourceUrl: 'https://github.com/barjr/ResQ',
   },
 ];
@@ -93,38 +99,42 @@ const Projects = () => {
                   ))}
                 </ul>
 
-                <div className='mt-8 -mb-3 flex gap-6 border-t border-zinc-800 pt-2 text-sm'>
-                  {project.liveUrl && (
-                    <a
-                      href={project.liveUrl}
-                      className='inline-flex min-h-11 items-center gap-1 text-white hover:text-zinc-300'
-                    >
-                      Live site<span className='sr-only'> for {project.title}</span>
-                      <span aria-hidden='true'>↗</span>
-                    </a>
-                  )}
-                  <a
-                    href={project.sourceUrl}
-                    className='inline-flex min-h-11 items-center gap-1 text-zinc-400 hover:text-white'
-                  >
-                    Source code<span className='sr-only'> for {project.title}</span>
-                    <span aria-hidden='true'>↗</span>
-                  </a>
-                </div>
+                {(project.liveUrl || project.sourceUrl) && (
+                  <div className='mt-8 -mb-3 flex gap-6 border-t border-zinc-800 pt-2 text-sm'>
+                    {project.liveUrl && (
+                      <a
+                        href={project.liveUrl}
+                        className='inline-flex min-h-11 items-center gap-1 text-white hover:text-zinc-300'
+                      >
+                        Live site<span className='sr-only'> for {project.title}</span>
+                        <span aria-hidden='true'>↗</span>
+                      </a>
+                    )}
+                    {project.sourceUrl && (
+                      <a
+                        href={project.sourceUrl}
+                        className='inline-flex min-h-11 items-center gap-1 text-zinc-400 hover:text-white'
+                      >
+                        Source code<span className='sr-only'> for {project.title}</span>
+                        <span aria-hidden='true'>↗</span>
+                      </a>
+                    )}
+                  </div>
+                )}
               </div>
             </article>
           ))}
 
           <a
             href='https://github.com/barjr'
-            className='flex min-h-64 flex-col items-center justify-center gap-3 rounded-2xl border border-dashed border-zinc-800 p-8 text-center transition-colors hover:border-zinc-600'
+            className='flex flex-col items-center gap-3 rounded-2xl border border-dashed border-zinc-800 p-8 text-center transition-colors hover:border-zinc-600 md:col-span-2 md:flex-row md:justify-between md:text-left'
           >
             <span className='text-lg text-zinc-200'>More on GitHub</span>
-            <span className='max-w-xs text-sm text-zinc-400'>
+            <span className='text-sm text-zinc-400'>
               New projects are in progress. Browse my repositories in the
               meantime.
             </span>
-            <span className='mt-2 text-sm text-zinc-400'>
+            <span className='text-sm text-zinc-400'>
               github.com/barjr <span aria-hidden='true'>↗</span>
             </span>
           </a>

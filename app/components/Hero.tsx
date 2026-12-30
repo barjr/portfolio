@@ -16,8 +16,8 @@ const Hero = () => {
           Open to software engineering roles
         </p>
         <KineticText
-          text='Brian'
-          className='text-7xl leading-none tracking-tight sm:text-8xl lg:text-9xl'
+          text='Brian Rolbiecki'
+          className='text-6xl leading-none tracking-tight sm:text-8xl lg:text-9xl'
         />
         <p className='mt-6 max-w-xl text-lg leading-relaxed text-zinc-400 sm:text-xl'>
           Full-stack software engineer building reliable, thoughtful products
