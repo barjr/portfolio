@@ -37,8 +37,8 @@ The site is a single scrolling page with four sections:
 | Section      | What it shows                                                                 |
 | ------------ | ----------------------------------------------------------------------------- |
 | **Hero**     | Name, a one-line summary, my current availability and calls to action         |
-| **About**    | A short bio, my focus and approach, and the languages and frameworks I use    |
 | **Projects** | Selected work as cards, each with a description, tech stack and source link   |
+| **About**    | A short bio, my focus and approach, and the languages and frameworks I use    |
 | **Contact**  | Email, GitHub and LinkedIn                                                    |
 
 ## Features
@@ -117,8 +117,11 @@ portfolio/
 │   │   ├── About.tsx       # Bio, quick facts and skills
 │   │   ├── Projects.tsx    # Project cards
 │   │   ├── Contact.tsx     # Email and social links
+│   │   ├── Footer.tsx      # Copyright line
 │   │   └── SectionHeading.tsx
 │   ├── public/             # Images imported by components
+│   ├── icon.tsx            # Browser tab icon
+│   ├── opengraph-image.tsx # Preview image for shared links
 │   ├── globals.css         # Tailwind setup and theme tokens
 │   ├── layout.tsx          # Root layout, font and page metadata
 │   └── page.tsx            # Puts the sections together
@@ -133,7 +136,7 @@ portfolio/
 
 Most content is stored as plain data at the top of each section component.
 
-**Add a project.** Add an entry to the `projects` array in [`app/components/Projects.tsx`](app/components/Projects.tsx). `liveUrl` is optional, and the "Live site" link only appears when it is set.
+**Add a project.** Add an entry to the `projects` array in [`app/components/Projects.tsx`](app/components/Projects.tsx). `liveUrl` and `screenshots` are optional. The "Live site" link only appears when `liveUrl` is set, and a project with `screenshots` gets a full-width card.
 
 ```ts
 {

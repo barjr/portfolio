@@ -26,7 +26,7 @@ const Hero = () => {
         <div className='mt-10 flex flex-wrap gap-4'>
           <a
             href='#projects'
-            className='rounded-full bg-white px-6 py-3 text-sm font-medium text-black transition-colors hover:bg-zinc-200'
+            className='rounded-full border border-white bg-white px-6 py-3 text-sm font-medium text-black transition-colors hover:border-zinc-200 hover:bg-zinc-200'
           >
             View my work
           </a>

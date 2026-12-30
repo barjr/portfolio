@@ -34,7 +34,7 @@ const About = () => {
           <dl className='grid gap-8 border-t border-zinc-800 pt-8 sm:grid-cols-3'>
             {facts.map((fact) => (
               <div key={fact.label}>
-                <dt className='mb-2 text-sm text-zinc-500'>{fact.label}</dt>
+                <dt className='mb-2 text-sm text-zinc-400'>{fact.label}</dt>
                 <dd className='text-zinc-200'>{fact.value}</dd>
               </div>
             ))}

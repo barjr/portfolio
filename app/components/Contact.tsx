@@ -14,31 +14,28 @@ const Contact = () => {
             </p>
             <a
               href='mailto:barjrwork@gmail.com'
-              className='mt-8 inline-block break-all border-b border-zinc-600 pb-2 text-2xl text-white transition-colors hover:border-white sm:text-3xl'
+              className='mt-8 inline-block break-all border-b border-zinc-600 pt-1 pb-2 text-2xl text-white transition-colors hover:border-white sm:text-3xl'
             >
-              barjrwork@gmail.com <span aria-hidden='true'>↗</span>
+              barjrwork@gmail.com
             </a>
           </div>
 
-          <div className='flex flex-wrap gap-x-8 gap-y-3 border-t border-zinc-800 pt-6 text-sm'>
+          <div className='flex flex-wrap gap-x-8 border-t border-zinc-800 pt-3 text-sm'>
             <a
               href='https://github.com/barjr'
-              className='text-zinc-400 transition-colors hover:text-white'
+              className='inline-flex min-h-11 items-center gap-1 text-zinc-400 transition-colors hover:text-white'
             >
               GitHub <span aria-hidden='true'>↗</span>
             </a>
             <a
               href='https://www.linkedin.com/in/barjr/'
-              className='text-zinc-400 transition-colors hover:text-white'
+              className='inline-flex min-h-11 items-center gap-1 text-zinc-400 transition-colors hover:text-white'
             >
               LinkedIn <span aria-hidden='true'>↗</span>
             </a>
           </div>
         </div>
       </div>
-      <footer className='mx-auto max-w-6xl border-t border-zinc-900 px-6 py-8 text-sm text-zinc-600'>
-        © {new Date().getFullYear()} Brian. Built with Next.js.
-      </footer>
     </section>
   );
 };

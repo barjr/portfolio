@@ -5,10 +5,16 @@ import { cn } from '@/lib/utils';
 
 const geist = Geist({ subsets: ['latin'], variable: '--font-sans' });
 
+const title = 'Brian | Full-stack Software Engineer';
+const description =
+  'Portfolio of Brian, a full-stack software engineer working with React, TypeScript and Python.';
+
 export const metadata: Metadata = {
-  title: 'Brian | Full-stack Software Engineer',
-  description:
-    'Portfolio of Brian, a full-stack software engineer working with React, TypeScript and Python.',
+  metadataBase: new URL('https://portfolio-pi-pied-38.vercel.app'),
+  title,
+  description,
+  openGraph: { title, description, type: 'website', url: '/' },
+  twitter: { card: 'summary_large_image' },
 };
 
 export default function RootLayout({ children }: LayoutProps<'/'>) {
