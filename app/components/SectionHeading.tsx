@@ -6,7 +6,7 @@ const SectionHeading = ({
   title: string;
 }) => (
   <div>
-    <p className='mb-4 font-mono text-xs uppercase tracking-[0.25em] text-zinc-500'>
+    <p className='mb-4 font-mono text-xs uppercase tracking-[0.25em] text-zinc-400'>
       {eyebrow}
     </p>
     <h2 className='max-w-md text-4xl font-light tracking-tight text-balance sm:text-5xl'>

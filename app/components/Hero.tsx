@@ -16,8 +16,8 @@ const Hero = () => {
           Open to software engineering roles
         </p>
         <KineticText
-          text='Brian'
-          className='text-7xl leading-none tracking-tight sm:text-8xl lg:text-9xl'
+          text='Brian Rolbiecki'
+          className='text-6xl leading-none tracking-tight sm:text-8xl lg:text-9xl'
         />
         <p className='mt-6 max-w-xl text-lg leading-relaxed text-zinc-400 sm:text-xl'>
           Full-stack software engineer building reliable, thoughtful products
@@ -26,7 +26,7 @@ const Hero = () => {
         <div className='mt-10 flex flex-wrap gap-4'>
           <a
             href='#projects'
-            className='rounded-full bg-white px-6 py-3 text-sm font-medium text-black transition-colors hover:bg-zinc-200'
+            className='rounded-full border border-white bg-white px-6 py-3 text-sm font-medium text-black transition-colors hover:border-zinc-200 hover:bg-zinc-200'
           >
             View my work
           </a>

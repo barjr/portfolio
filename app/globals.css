@@ -5,12 +5,13 @@
 @custom-variant dark (&:is(.dark *));
 
 html {
-  scroll-behavior: smooth;
-  scrollbar-width: none;
+  color-scheme: dark;
 }
 
-html::-webkit-scrollbar {
-  display: none;
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
 @theme inline {

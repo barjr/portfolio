@@ -117,6 +117,7 @@ export const FlickeringGrid: React.FC<FlickeringGridProps> = ({
     let resizeObserver: ResizeObserver | null = null
     let intersectionObserver: IntersectionObserver | null = null
     let gridParams: ReturnType<typeof setupCanvas> | null = null
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)")
 
     if (canvas && container && ctx) {
       const updateCanvasSize = () => {
@@ -145,11 +146,18 @@ export const FlickeringGrid: React.FC<FlickeringGridProps> = ({
           gridParams.squares,
           gridParams.dpr
         )
-        animationFrameId = requestAnimationFrame(animate)
+        // With reduced motion, stop after one still frame.
+        if (!reducedMotion.matches) {
+          animationFrameId = requestAnimationFrame(animate)
+        }
       }
 
       resizeObserver = new ResizeObserver(() => {
         updateCanvasSize()
+        // Resizing clears the canvas, and no loop is running to redraw it.
+        if (reducedMotion.matches) {
+          animationFrameId = requestAnimationFrame(animate)
+        }
       })
       resizeObserver.observe(container)
 
@@ -182,7 +190,7 @@ export const FlickeringGrid: React.FC<FlickeringGridProps> = ({
   return (
     <div
       ref={containerRef}
-      className={cn(`h-full w-full ${className}`)}
+      className={cn("h-full w-full", className)}
       {...props}
     >
       <canvas
